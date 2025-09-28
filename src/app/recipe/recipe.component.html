@@ -1,0 +1,24 @@
+<div class="recipe-page">
+  <div class="recipe-content" *ngIf="recipe">
+    <h1>{{ foodName }}</h1>
+    <img [src]="recipe.img" alt="{{ foodName }}" class="img-fluid">
+    
+    <h3>Ingredients</h3>
+    <ul>
+      <li *ngFor="let ing of recipe.ingredients">{{ ing }}</li>
+    </ul>
+
+    <h3>Steps</h3>
+    <ol>
+      <li *ngFor="let step of recipe.steps">{{ step }}</li>
+    </ol>
+
+    <!-- Back to Menu Button -->
+    <button class="back-btn mt-4" routerLink="/view"><i class="fa-solid fa-arrow-left"></i>Back to Menu</button>
+  </div>
+
+  <div class="recipe-content" *ngIf="!recipe">
+    <h2>Recipe not found for {{ foodName }}</h2>
+    <button class="back-btn mt-4" routerLink="/view"><i class="fa-solid fa-arrow-left"></i> Back to Menu</button>
+  </div>
+</div>

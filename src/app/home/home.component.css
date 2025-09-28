@@ -1,0 +1,21 @@
+.bb{
+    background-image: url('https://wallpapers.com/images/hd/food-4k-3gsi5u6kjma5zkj0.jpg');
+}
+.sub-head{
+    color: white;
+    font-size: 80px;
+    filter: drop-shadow(5px 5px 10px yellow);
+    animation: hem 1s infinite linear;
+}
+.hd{
+    height: 100vh;
+    margin-top: 70px;
+    color: aliceblue;
+    font-size: 50px;
+    margin-left: 30px;
+}
+.ser{
+    font-size: 20px;
+    font-family: "Ancizar Serif", serif;
+    font-weight: bold;
+}

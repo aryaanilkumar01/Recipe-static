@@ -1,1 +1,13 @@
 /* You can add global styles to this file, and also import other style files */
+* {
+    margin: 0;
+    padding: 0;
+    
+}
+html {
+  scroll-behavior: smooth;
+}
+section {
+  padding-top: 100px;   /* extra space for fixed navbar */
+  margin-top: -100px;   /* pull section back up so layout looks normal */
+}

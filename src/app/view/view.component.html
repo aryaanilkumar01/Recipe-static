@@ -1,0 +1,63 @@
+<div class="view-page">
+  <div class="overlay">
+    <div class="content container text-white">
+
+      <!-- Fast Food Section -->
+      <h2 class="section-heading">Fast Food Classics</h2>
+      <div class="row mb-5">
+        <div class="col-md-4 mb-4" *ngFor="let item of fastFoods">
+          <div class="card bg-dark bg-opacity-50 text-white h-100" [routerLink]="['/recipe', item.name]" style="cursor: pointer;">
+            <img [src]="item.img" class="card-img-top" alt="{{item.name}}">
+            <div class="card-body">
+              <h5 class="card-title">{{item.name}}</h5>
+              <p class="card-text">{{item.desc}}</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Kerala Food Section -->
+      <h2 class="section-heading">Kerala Specialties</h2>
+      <div class="row mb-5">
+        <div class="col-md-4 mb-4" *ngFor="let item of keralaFoods">
+          <div class="card bg-dark bg-opacity-50 text-white h-100" [routerLink]="['/recipe', item.name]" style="cursor: pointer;">
+            <img [src]="item.img" class="card-img-top" alt="{{item.name}}">
+            <div class="card-body">
+              <h5 class="card-title">{{item.name}}</h5>
+              <p class="card-text">{{item.desc}}</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Juices Section -->
+      <h2 class="section-heading">Fresh Juices & Smoothies</h2>
+      <div class="row mb-5">
+        <div class="col-md-4 mb-4" *ngFor="let item of juices">
+          <div class="card bg-dark bg-opacity-50 text-white h-100" [routerLink]="['/recipe', item.name]" style="cursor: pointer;">
+            <img [src]="item.img" class="card-img-top" alt="{{item.name}}">
+            <div class="card-body">
+              <h5 class="card-title">{{item.name}}</h5>
+              <p class="card-text">{{item.desc}}</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- North Indian Section -->
+      <h2 class="section-heading">North Indian Delights</h2>
+      <div class="row mb-5">
+        <div class="col-md-4 mb-4" *ngFor="let item of northIndianFoods">
+          <div class="card bg-dark bg-opacity-50 text-white h-100" [routerLink]="['/recipe', item.name]" style="cursor: pointer;">
+            <img [src]="item.img" class="card-img-top" alt="{{item.name}}">
+            <div class="card-body">
+              <h5 class="card-title">{{item.name}}</h5>
+              <p class="card-text">{{item.desc}}</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</div>
